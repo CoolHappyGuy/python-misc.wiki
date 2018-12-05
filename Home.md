@@ -6,6 +6,6 @@ Uploaded a .gitignore from COUNTRY (@COUNTRY!).
 
 **Project** This project is a sandbox and learning area for Python related projects.
 
-*Helpful Links*
+### Helpful Links
 
-[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet target="_blank")
