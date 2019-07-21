@@ -1,3 +1,5 @@
+**July, 2019**: Added Udemy `Learn Python by Building a Blockchain & Cryptocurrency`
+
 **December 5, 2018**: Uploaded a .gitignore from COUNTRY (@COUNTRY!).
 
 **December 4, 2018**: Tonight I successfully installed PyCharm it is at least ostensibly connected to this account.  
